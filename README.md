@@ -15,6 +15,7 @@ This portfolio project showcases the NLP (Natural Language Processing) technique
 ### File Guide:
 - Main notebook file: (To be added)
 - Powerpoint slideshow: (To be added)
+- Dataset (https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/clean_nus_sms.csv)
 
 
 Thank you for taking the time to review this project!
