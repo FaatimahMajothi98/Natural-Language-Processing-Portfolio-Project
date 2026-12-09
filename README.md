@@ -13,9 +13,9 @@ This portfolio project showcases the NLP (Natural Language Processing) technique
 - Organise and report findings.
 
 ### File Guide:
-- Main notebook file: ([To be added](https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/NLP-Analysis.ipynb))
-- Powerpoint slideshow: ([To be added](https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/NLP-Presentation.pptx))
-- Dataset (https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/clean_nus_sms.csv)
+- Main notebook file: (['NLP-Analysis.ipynb'](https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/NLP-Analysis.ipynb))
+- Powerpoint slideshow: (['NLP-Presentation.pptx'](https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/NLP-Presentation.pptx))
+- Dataset: (['clean_nus_sms.csv'](https://github.com/FaatimahMajothi98/Natural-Language-Processing-Portfolio-Project/blob/main/Main%20Content/clean_nus_sms.csv))
 
 
 Thank you for taking the time to review this project!
